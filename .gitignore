@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/raw/
+data/filtered/
+*.safetensors
+*.bin
+checkpoints/
+*.egg-info/

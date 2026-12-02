@@ -42,6 +42,21 @@ its weights store. Knowledge and factual recall do not benefit.
   DeepSeek-V4.1-Flash, LiveCodeBench gains with 27% fewer
   thinking tokens.
 
+## Layout
+
+- `loop_anything/` — Python package: `loop.py` (pass scheduling),
+  `adapter.py` (adapter layout), `data/` (sample / verify /
+  filter), `train/` (adapter training), `eval/` (held-out eval),
+  `serve/` (inference-side loop support, e.g. vLLM plugin).
+- `configs/models/` — per-model loop configs (prelude/core/coda
+  split, passes). `configs/tasks/` — per-task configs (problem
+  source, verifier, eval split).
+- `data/` — generated data (not committed). `adapters/` — trained
+  adapter registry (configs + reports, weights on HF).
+- `benchmarks/` — eval harnesses and results. `docs/` — design,
+  data recipe, training, evaluation. `examples/`, `scripts/`,
+  `tests/` — TBD with the first implementation.
+
 ## Status
 
-Early. Roadmap and first target model TBD.
+Empty skeleton. Roadmap and first target model TBD.
