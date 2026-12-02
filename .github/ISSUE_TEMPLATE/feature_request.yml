@@ -1,0 +1,12 @@
+name: Feature request
+description: A new model, task family, verifier, or engine to support
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it do?
+      description: Model/task/engine, and why it matters.
+    validations:
+      required: true

@@ -1,0 +1,19 @@
+name: Bug report
+description: Something in the loop, adapter, data pipeline or eval is wrong
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you ran, what you expected, what you got.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Reproduction
+      description: Model, adapter, task, commands — enough to reproduce.
+    validations:
+      required: true

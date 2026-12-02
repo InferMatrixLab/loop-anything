@@ -56,6 +56,9 @@ its weights store. Knowledge and factual recall do not benefit.
 - `benchmarks/` — eval harnesses and results. `docs/` — design,
   data recipe, training, evaluation. `examples/`, `scripts/`,
   `tests/` — TBD with the first implementation.
+- Repo conventions in `AGENTS.md`. Docs layout follows
+  yetone/magpie (`docs/` guides + `docs/subsystems/` one doc per
+  subsystem); issue templates and CI under `.github/`.
 
 ## Status
 
